@@ -1,0 +1,45 @@
+# Never upload APKs
+*.apk
+*.idsig
+
+# Root: extracted apk artifacts
+/classes.dex
+/classes2.dex
+/classes3.dex
+/classes4.dex
+/DebugProbesKt.bin
+/AndroidManifest.xml
+/resources.arsc
+
+# Unmodified decompile output (rebuild only needs smali_classes3)
+/smali/
+/smali_classes2/
+/smali_classes4/
+/jadx_out/
+/META-INF/
+/assets/
+/lib/
+/kotlin/
+/res/
+
+# _work: big build/decode artifacts
+/_work/decoded/
+/_work/stage/
+/_work/bak_final/
+/_work/bak_check/
+/_work/listdex/
+/_work/libs/
+/_work/d8out/
+/_work/d8out3/
+/_work/classes/
+/_work/classes3/
+/_work/src/
+/_work/src3/
+/_work/newsmali/
+/_work/newsmali_bookmark/
+/_work/out_bookmark/
+/_work/dex_bookmark/
+/_work/bak_bookmark/
+/_work/bak_d8/
+/_work/dexdump.txt
+/_work/*.dex

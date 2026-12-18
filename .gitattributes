@@ -1,0 +1,3 @@
+# smali must stay byte-exact (patch scripts assert CRLF anchors)
+*.smali -text
+*.cmd -text

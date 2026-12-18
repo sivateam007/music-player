@@ -1,0 +1,171 @@
+.class Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;
+.super Ljava/lang/Object;
+.source "MediaSessionLegacyStub.java"
+
+# interfaces
+.implements Lcom/google/common/util/concurrent/FutureCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;->updateMetadataIfChanged()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/google/common/util/concurrent/FutureCallback<",
+        "Landroid/graphics/Bitmap;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$1:Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;
+
+.field final synthetic val$newDurationMs:J
+
+.field final synthetic val$newMediaId:Ljava/lang/String;
+
+.field final synthetic val$newMediaMetadata:Landroidx/media3/common/MediaMetadata;
+
+.field final synthetic val$newMediaUri:Landroid/net/Uri;
+
+
+# direct methods
+.method constructor <init>(Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;Landroidx/media3/common/MediaMetadata;Ljava/lang/String;Landroid/net/Uri;J)V
+    .registers 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 1391
+    iput-object p1, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->this$1:Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;
+
+    iput-object p2, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->val$newMediaMetadata:Landroidx/media3/common/MediaMetadata;
+
+    iput-object p3, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->val$newMediaId:Ljava/lang/String;
+
+    iput-object p4, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->val$newMediaUri:Landroid/net/Uri;
+
+    iput-wide p5, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->val$newDurationMs:J
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onFailure(Ljava/lang/Throwable;)V
+    .registers 3
+
+    .line 1410
+    iget-object v0, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->this$1:Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;
+
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;->this$0:Landroidx/media3/session/MediaSessionLegacyStub;
+
+    # getter for: Landroidx/media3/session/MediaSessionLegacyStub;->pendingBitmapLoadCallback:Lcom/google/common/util/concurrent/FutureCallback;
+    invoke-static {v0}, Landroidx/media3/session/MediaSessionLegacyStub;->access$800(Landroidx/media3/session/MediaSessionLegacyStub;)Lcom/google/common/util/concurrent/FutureCallback;
+
+    move-result-object v0
+
+    if-eq p0, v0, :cond_b
+
+    return-void
+
+    .line 1413
+    :cond_b
+    const-string v0, "MediaSessionLegacyStub"
+
+    # invokes: Landroidx/media3/session/MediaSessionLegacyStub;->getBitmapLoadErrorMessage(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {p1}, Landroidx/media3/session/MediaSessionLegacyStub;->access$900(Ljava/lang/Throwable;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Landroidx/media3/common/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public onSuccess(Landroid/graphics/Bitmap;)V
+    .registers 9
+
+    .line 1394
+    iget-object v0, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->this$1:Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;
+
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;->this$0:Landroidx/media3/session/MediaSessionLegacyStub;
+
+    # getter for: Landroidx/media3/session/MediaSessionLegacyStub;->pendingBitmapLoadCallback:Lcom/google/common/util/concurrent/FutureCallback;
+    invoke-static {v0}, Landroidx/media3/session/MediaSessionLegacyStub;->access$800(Landroidx/media3/session/MediaSessionLegacyStub;)Lcom/google/common/util/concurrent/FutureCallback;
+
+    move-result-object v0
+
+    if-eq p0, v0, :cond_b
+
+    return-void
+
+    .line 1397
+    :cond_b
+    iget-object v0, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->this$1:Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;
+
+    iget-object v0, v0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;->this$0:Landroidx/media3/session/MediaSessionLegacyStub;
+
+    .line 1398
+    # getter for: Landroidx/media3/session/MediaSessionLegacyStub;->sessionCompat:Landroidx/media3/session/legacy/MediaSessionCompat;
+    invoke-static {v0}, Landroidx/media3/session/MediaSessionLegacyStub;->access$300(Landroidx/media3/session/MediaSessionLegacyStub;)Landroidx/media3/session/legacy/MediaSessionCompat;
+
+    move-result-object v0
+
+    iget-object v1, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->val$newMediaMetadata:Landroidx/media3/common/MediaMetadata;
+
+    iget-object v2, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->val$newMediaId:Ljava/lang/String;
+
+    iget-object v3, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->val$newMediaUri:Landroid/net/Uri;
+
+    iget-wide v4, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->val$newDurationMs:J
+
+    move-object v6, p1
+
+    .line 1399
+    invoke-static/range {v1 .. v6}, Landroidx/media3/session/LegacyConversions;->convertToMediaMetadataCompat(Landroidx/media3/common/MediaMetadata;Ljava/lang/String;Landroid/net/Uri;JLandroid/graphics/Bitmap;)Landroidx/media3/session/legacy/MediaMetadataCompat;
+
+    move-result-object p1
+
+    .line 1397
+    # invokes: Landroidx/media3/session/MediaSessionLegacyStub;->setMetadata(Landroidx/media3/session/legacy/MediaSessionCompat;Landroidx/media3/session/legacy/MediaMetadataCompat;)V
+    invoke-static {v0, p1}, Landroidx/media3/session/MediaSessionLegacyStub;->access$1000(Landroidx/media3/session/legacy/MediaSessionCompat;Landroidx/media3/session/legacy/MediaMetadataCompat;)V
+
+    .line 1405
+    iget-object p1, p0, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->this$1:Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;
+
+    iget-object p1, p1, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast;->this$0:Landroidx/media3/session/MediaSessionLegacyStub;
+
+    # getter for: Landroidx/media3/session/MediaSessionLegacyStub;->sessionImpl:Landroidx/media3/session/MediaSessionImpl;
+    invoke-static {p1}, Landroidx/media3/session/MediaSessionLegacyStub;->access$100(Landroidx/media3/session/MediaSessionLegacyStub;)Landroidx/media3/session/MediaSessionImpl;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroidx/media3/session/MediaSessionImpl;->onNotificationRefreshRequired()V
+
+    return-void
+.end method
+
+.method public bridge synthetic onSuccess(Ljava/lang/Object;)V
+    .registers 2
+
+    .line 1391
+    check-cast p1, Landroid/graphics/Bitmap;
+
+    invoke-virtual {p0, p1}, Landroidx/media3/session/MediaSessionLegacyStub$ControllerLegacyCbForBroadcast$1;->onSuccess(Landroid/graphics/Bitmap;)V
+
+    return-void
+.end method

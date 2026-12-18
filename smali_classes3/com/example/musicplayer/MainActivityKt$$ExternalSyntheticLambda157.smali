@@ -1,0 +1,66 @@
+.class public final synthetic Lcom/example/musicplayer/MainActivityKt$$ExternalSyntheticLambda157;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# instance fields
+.field public final synthetic f$0:Ljava/util/List;
+
+.field public final synthetic f$1:Lcom/example/musicplayer/Playlist;
+
+.field public final synthetic f$2:Lcom/example/musicplayer/MusicViewModel;
+
+.field public final synthetic f$3:Landroidx/compose/runtime/State;
+
+.field public final synthetic f$4:Landroidx/compose/runtime/MutableState;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/util/List;Lcom/example/musicplayer/Playlist;Lcom/example/musicplayer/MusicViewModel;Landroidx/compose/runtime/State;Landroidx/compose/runtime/MutableState;)V
+    .registers 6
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/example/musicplayer/MainActivityKt$$ExternalSyntheticLambda157;->f$0:Ljava/util/List;
+
+    iput-object p2, p0, Lcom/example/musicplayer/MainActivityKt$$ExternalSyntheticLambda157;->f$1:Lcom/example/musicplayer/Playlist;
+
+    iput-object p3, p0, Lcom/example/musicplayer/MainActivityKt$$ExternalSyntheticLambda157;->f$2:Lcom/example/musicplayer/MusicViewModel;
+
+    iput-object p4, p0, Lcom/example/musicplayer/MainActivityKt$$ExternalSyntheticLambda157;->f$3:Landroidx/compose/runtime/State;
+
+    iput-object p5, p0, Lcom/example/musicplayer/MainActivityKt$$ExternalSyntheticLambda157;->f$4:Landroidx/compose/runtime/MutableState;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 8
+
+    .line 0
+    iget-object v0, p0, Lcom/example/musicplayer/MainActivityKt$$ExternalSyntheticLambda157;->f$0:Ljava/util/List;
+
+    iget-object v1, p0, Lcom/example/musicplayer/MainActivityKt$$ExternalSyntheticLambda157;->f$1:Lcom/example/musicplayer/Playlist;
+
+    iget-object v2, p0, Lcom/example/musicplayer/MainActivityKt$$ExternalSyntheticLambda157;->f$2:Lcom/example/musicplayer/MusicViewModel;
+
+    iget-object v3, p0, Lcom/example/musicplayer/MainActivityKt$$ExternalSyntheticLambda157;->f$3:Landroidx/compose/runtime/State;
+
+    iget-object v4, p0, Lcom/example/musicplayer/MainActivityKt$$ExternalSyntheticLambda157;->f$4:Landroidx/compose/runtime/MutableState;
+
+    move-object v5, p1
+
+    check-cast v5, Landroidx/compose/foundation/lazy/LazyListScope;
+
+    invoke-static/range {v0 .. v5}, Lcom/example/musicplayer/MainActivityKt;->MusicApp$lambda$254$lambda$253$lambda$252$lambda$251(Ljava/util/List;Lcom/example/musicplayer/Playlist;Lcom/example/musicplayer/MusicViewModel;Landroidx/compose/runtime/State;Landroidx/compose/runtime/MutableState;Landroidx/compose/foundation/lazy/LazyListScope;)Lkotlin/Unit;
+
+    move-result-object p1
+
+    return-object p1
+.end method
